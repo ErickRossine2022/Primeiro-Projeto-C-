@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/run/media/erickrossine/HD500/C/Projetos/BicicletaComRodinhaPlusPlus/build",
+  "command": "/usr/bin/c++   -g -o CMakeFiles/BicicletaComRodinha.dir/src/main.cpp.o -c /run/media/erickrossine/HD500/C/Projetos/BicicletaComRodinhaPlusPlus/src/main.cpp",
+  "file": "/run/media/erickrossine/HD500/C/Projetos/BicicletaComRodinhaPlusPlus/src/main.cpp",
+  "output": "CMakeFiles/BicicletaComRodinha.dir/src/main.cpp.o"
+},
+{
+  "directory": "/run/media/erickrossine/HD500/C/Projetos/BicicletaComRodinhaPlusPlus/build",
+  "command": "/usr/bin/c++   -g -o CMakeFiles/BicicletaComRodinha.dir/src/Entities/testeclasse.cpp.o -c /run/media/erickrossine/HD500/C/Projetos/BicicletaComRodinhaPlusPlus/src/Entities/testeclasse.cpp",
+  "file": "/run/media/erickrossine/HD500/C/Projetos/BicicletaComRodinhaPlusPlus/src/Entities/testeclasse.cpp",
+  "output": "CMakeFiles/BicicletaComRodinha.dir/src/Entities/testeclasse.cpp.o"
+}
+]

@@ -1,0 +1,3 @@
+/run/media/erickrossine/HD500/C/Projetos/BicicletaComRodinhaPlusPlus/build/CMakeFiles/BicicletaComRodinha.dir
+/run/media/erickrossine/HD500/C/Projetos/BicicletaComRodinhaPlusPlus/build/CMakeFiles/edit_cache.dir
+/run/media/erickrossine/HD500/C/Projetos/BicicletaComRodinhaPlusPlus/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -Wl,--dependency-file=CMakeFiles/BicicletaComRodinha.dir/link.d CMakeFiles/BicicletaComRodinha.dir/src/main.cpp.o CMakeFiles/BicicletaComRodinha.dir/src/Entities/testeclasse.cpp.o -o BicicletaComRodinha
