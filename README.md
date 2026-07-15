@@ -175,8 +175,9 @@ int main(int argc, char const *argv[])
 
 ```
 
-
 ## 🧑🏽‍💻 TERCEIRO PROGRAMA CRIANDO MINHA PRIMEIRA CLASSE EM C++ E METODOS/CONSTRUTORES
+
+***Main.Cpp***
 
 ```cpp
 
@@ -259,4 +260,71 @@ int main(int argc, char const *argv[])
     }
     
 
+```
+
+***testeclasse.h***
+
+```cpp
+
+    #pragma once //impede que o Arquivo Seja Incluido duas vezes
+
+    #include <iostream> //inclui a biblioteca padrão 
+    #include <string>   //inclui a biblioteca que permite declarar variaveis do tipo string
+
+    using namespace std; //permite abriviar o nome std para usar suas funções de forma mais curta
+
+    class testeclasse
+    {
+        private: //declara um escopo privado a classe
+            string name; //variavel nome 
+
+        public: //declara escopo publico
+            //Declara um Construtor
+            testeclasse(string name);
+            //Declara um Metodo que imprime o nome
+            void MetodoName();
+            //Metodo que Retorna a Substituição do Nome
+            void Rename(string name);
+
+        /*
+            private: //declara um escopo privado a classe
+            //Metodo Privado que Retorna a Substituição do Nome
+            void Rename(string name);
+
+        */
+        
+    };
+
+```
+
+***testeclasse.cpp***
+
+```cpp
+    #include "testeclasse.h"
+
+    testeclasse::testeclasse(string name)
+    {
+        // "this->name" refere-se ao atributo da classe.
+        // O parâmetro do construtor também se chama "name".
+        // Esta linha copia o valor recebido no parâmetro para
+        // o atributo da classe Pros Mais itimos Variavel da Classe.
+        this->name = name;
+    }
+
+
+    // Implementação do método declarado em testeclasse.h.
+    // Exibe o nome armazenado no atributo da classe.
+
+    void testeclasse::MetodoName()
+    {
+        cout << name << endl;
+    }
+
+    //faz a mesma coisa só que agora ele substitui o valor name
+    void testeclasse::Rename(string name)
+    {
+        this->name = name;
+
+        cout << "Seu Novo Nome: " << this->name << std::endl;
+    }
 ```
